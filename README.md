@@ -163,4 +163,4 @@ pyinstaller --noconsole --onefile checker.py -n AutoChecker
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+All Rights Reserved — Evaluation & Personal Non-Commercial Use Only (No AI Training). See [`LICENSE`](LICENSE).
